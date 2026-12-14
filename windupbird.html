@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>奇鸟行状录 · 音乐索引</title>
+<meta name="description" content="《奇鸟行状录》音乐索引，按章节收录中日英对照与 Spotify 曲目。">
+<style>
+* {box-sizing: border-box}
+:root {color-scheme: light; --ink:#293631; --muted:#55635b; --line:#d9dfd7; --green:#354f6a; --paper:#f8f7f2}
+body {margin:0; background:var(--paper); color:var(--ink); font:17px/1.7 Georgia,"Songti SC",serif}
+a {color:var(--green); text-underline-offset:.18em}
+a:hover {color:#1b375b}
+aside {position:fixed; inset:0 auto 0 0; width:225px; padding:30px 22px; overflow:auto; background:#e7ecf0; font:14px/1.6 system-ui,sans-serif}
+aside h2 {font-size:17px; margin:0 0 10px}
+aside p {margin:10px 0}
+.nav-title {font-size:.9rem;font-weight:650;margin-top:1rem}
+.empty h2 {font-size:1.1rem;margin:1.2rem 0 .2rem}
+.empty p {margin:.2rem 0 .7rem}
+.book-part > h2 {color:var(--green);font-size:1.9rem}
+.chapter h3 {font-size:1.25rem}
+.scene h4 {margin:0 0 .4rem;font-size:1.13rem}
+nav {display:grid; grid-template-columns:repeat(4,1fr); gap:7px; margin:15px 0}
+nav a {text-align:center; border-radius:4px; padding:5px 2px; background:#f8faf6; text-decoration:none}
+input {width:100%; margin-top:19px; padding:10px; border:1px solid #b8c6bc; border-radius:4px; font:inherit; background:white; color:inherit}
+main {max-width:1080px; margin-left:225px; padding:46px 45px 70px}
+header {padding:26px 0; border-bottom:1px solid var(--line)}
+h1 {font-size:clamp(30px,5vw,52px); line-height:1.25; margin:10px 0; color:var(--green)}
+h2 {font-size:26px; margin:37px 0 15px}
+h3 {font-size:20px; margin:0 0 5px}
+p {margin:6px 0 13px}
+.small,.name,dt {color:var(--muted); font:14px/1.55 system-ui,sans-serif}
+.scene {padding:20px 0; border-bottom:1px solid var(--line); scroll-margin-top:14px}
+.scene:last-child {border-bottom:0}
+.objects {display:grid; gap:7px; margin:13px 0 0}
+.object {background:#eef1f4; border-radius:4px; padding:9px 13px}
+.object p {margin:2px 0; font-size:15px}
+.object-heading {display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 14px}
+.object-heading a {font:14px/1.5 system-ui,sans-serif}
+details {margin:12px 0; padding:8px 12px; border:1px solid var(--line); border-radius:4px}
+summary {cursor:pointer}
+.versions {margin:8px 0}
+.versions div {padding:5px 0; display:grid; grid-template-columns:170px 1fr; gap:8px}
+dd {margin:0}
+.table {overflow-x:auto}
+table {width:100%; border-collapse:collapse; font:14px/1.6 system-ui,sans-serif}
+td,th {text-align:left; vertical-align:top; border-bottom:1px solid var(--line); padding:8px 9px}
+th {background:#e7ece4}
+tr:target {background:#e0eadb}
+#editions li {margin:5px 0}
+[hidden] {display:none!important}
+@media(max-width:760px) {
+  aside {position:static; width:auto; padding:15px 20px}
+  nav {grid-template-columns:repeat(6,1fr); margin-bottom:0}
+  main {margin:0; padding:15px 20px 45px}
+  .versions div {grid-template-columns:1fr; gap:0}
+}
+@media print {aside {display:none} main {margin:0; padding:0} .object {break-inside:avoid}}
+</style>
+</head>
+<body>
+<aside aria-label="章节与搜索">
+  <p><a href="index.html">返回小说音乐索引</a></p>
+  <h2>奇鸟行状录 · 音乐索引</h2>
+  <p><a href="#intro">简介</a> · <a href="#playlist">曲目</a> · <a href="#editions">版本</a></p>
+  <label for="query">查找</label>
+  <input type="search" id="query" placeholder="歌名、音乐人或场景">
+  <p id="result" class="small" aria-live="polite"></p>
+  <p class="nav-title">第一部 · 贼喜鹊篇</p><nav aria-label="第一部 · 贼喜鹊篇"><a href="#ch-1-01" aria-label="第一部第1章">01</a><a href="#ch-1-02" aria-label="第一部第2章">02</a><a href="#ch-1-03" aria-label="第一部第3章">03</a><a href="#ch-1-04" aria-label="第一部第4章">04</a><a href="#ch-1-05" aria-label="第一部第5章">05</a><a href="#ch-1-06" aria-label="第一部第6章">06</a><a href="#ch-1-07" aria-label="第一部第7章">07</a><a href="#ch-1-08" aria-label="第一部第8章">08</a><a href="#ch-1-09" aria-label="第一部第9章">09</a><a href="#ch-1-10" aria-label="第一部第10章">10</a><a href="#ch-1-11" aria-label="第一部第11章">11</a><a href="#ch-1-12" aria-label="第一部第12章">12</a><a href="#ch-1-13" aria-label="第一部第13章">13</a></nav><p class="nav-title">第二部 · 预言鸟篇</p><nav aria-label="第二部 · 预言鸟篇"><a href="#ch-2-01" aria-label="第二部第1章">01</a><a href="#ch-2-02" aria-label="第二部第2章">02</a><a href="#ch-2-03" aria-label="第二部第3章">03</a><a href="#ch-2-04" aria-label="第二部第4章">04</a><a href="#ch-2-05" aria-label="第二部第5章">05</a><a href="#ch-2-06" aria-label="第二部第6章">06</a><a href="#ch-2-07" aria-label="第二部第7章">07</a><a href="#ch-2-08" aria-label="第二部第8章">08</a><a href="#ch-2-09" aria-label="第二部第9章">09</a><a href="#ch-2-10" aria-label="第二部第10章">10</a><a href="#ch-2-11" aria-label="第二部第11章">11</a><a href="#ch-2-12" aria-label="第二部第12章">12</a><a href="#ch-2-13" aria-label="第二部第13章">13</a><a href="#ch-2-14" aria-label="第二部第14章">14</a><a href="#ch-2-15" aria-label="第二部第15章">15</a><a href="#ch-2-16" aria-label="第二部第16章">16</a><a href="#ch-2-17" aria-label="第二部第17章">17</a><a href="#ch-2-18" aria-label="第二部第18章">18</a></nav><p class="nav-title">第三部 · 捕鸟人篇</p><nav aria-label="第三部 · 捕鸟人篇"><a href="#ch-3-01" aria-label="第三部第1章">01</a><a href="#ch-3-02" aria-label="第三部第2章">02</a><a href="#ch-3-03" aria-label="第三部第3章">03</a><a href="#ch-3-04" aria-label="第三部第4章">04</a><a href="#ch-3-05" aria-label="第三部第5章">05</a><a href="#ch-3-06" aria-label="第三部第6章">06</a><a href="#ch-3-07" aria-label="第三部第7章">07</a><a href="#ch-3-08" aria-label="第三部第8章">08</a><a href="#ch-3-09" aria-label="第三部第9章">09</a><a href="#ch-3-10" aria-label="第三部第10章">10</a><a href="#ch-3-11" aria-label="第三部第11章">11</a><a href="#ch-3-12" aria-label="第三部第12章">12</a><a href="#ch-3-13" aria-label="第三部第13章">13</a><a href="#ch-3-14" aria-label="第三部第14章">14</a><a href="#ch-3-15" aria-label="第三部第15章">15</a><a href="#ch-3-16" aria-label="第三部第16章">16</a><a href="#ch-3-17" aria-label="第三部第17章">17</a><a href="#ch-3-18" aria-label="第三部第18章">18</a><a href="#ch-3-19" aria-label="第三部第19章">19</a><a href="#ch-3-20" aria-label="第三部第20章">20</a><a href="#ch-3-21" aria-label="第三部第21章">21</a><a href="#ch-3-22" aria-label="第三部第22章">22</a><a href="#ch-3-23" aria-label="第三部第23章">23</a><a href="#ch-3-24" aria-label="第三部第24章">24</a><a href="#ch-3-25" aria-label="第三部第25章">25</a><a href="#ch-3-26" aria-label="第三部第26章">26</a><a href="#ch-3-27" aria-label="第三部第27章">27</a><a href="#ch-3-28" aria-label="第三部第28章">28</a><a href="#ch-3-29" aria-label="第三部第29章">29</a><a href="#ch-3-30" aria-label="第三部第30章">30</a><a href="#ch-3-31" aria-label="第三部第31章">31</a><a href="#ch-3-32" aria-label="第三部第32章">32</a><a href="#ch-3-33" aria-label="第三部第33章">33</a><a href="#ch-3-34" aria-label="第三部第34章">34</a><a href="#ch-3-35" aria-label="第三部第35章">35</a><a href="#ch-3-36" aria-label="第三部第36章">36</a><a href="#ch-3-37" aria-label="第三部第37章">37</a><a href="#ch-3-38" aria-label="第三部第38章">38</a><a href="#ch-3-39" aria-label="第三部第39章">39</a><a href="#ch-3-40" aria-label="第三部第40章">40</a><a href="#ch-3-41" aria-label="第三部第41章">41</a></nav>
+</aside>
+<main id="intro">
+<header>
+  <p class="small">村上春树 · ねじまき鳥クロニクル · The Wind-Up Bird Chronicle</p>
+  <h1>奇鸟行状录</h1>
+  <p>冈田亨煮意大利面时，广播正放着罗西尼的《贼喜鹊》。从洗衣店的轻音乐，到深夜电台的舒曼和肉豆蔻背出的《魔笛》唱段，循着小说三部里的声音重读故事。</p>
+  <p><a href="#ch-1-01">从第一章读起</a> · <a href="#playlist">按章聆听</a></p>
+  <p class="small">三部共 72 章 · 49 处音乐场景 · 中日英对照</p>
+</header>
+<section class="book-part" id="part1"><h2>第一部 · 贼喜鹊篇</h2>
+<section class="chapter" id="ch-1-01"><h3>第1章 · 星期二的拧发条鸟，六根手指与四个乳房</h3>
+<article class="scene" id="scene1"><h4>煮面时的调频广播</h4><p>冈田一边煮意大利面一边跟着广播吹口哨。阿巴多指挥的乐团即将到达乐章高潮。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">我正随着调频广播吹口哨，吹罗西尼的《贼喜鹊》。 […] 一来面条正煮在火候上，二来克劳迪奥·阿巴多正准备将伦敦乐团驱往乐章的峰巅。</dd></div><div><dt>日文原文</dt><dd lang="ja">僕はＦＭ放送にあわせてロッシーニの『泥棒かささぎ』の序曲を口笛で吹いていた。 […] スパゲティーはゆであがる寸前だったし、クラウディオ・アバドは今まさにロンドン交響楽団をその音楽的ピークに持ちあげようとしていたのだ。</dd></div><div><dt>Rubin 英译 · 第一部第1章</dt><dd lang="en">When the phone rang I was in the kitchen, boiling a potful of spaghetti and whistling along with an FM broadcast of the overture to Rossini’s The Thieving Magpie, which has to be the perfect music for cooking pasta. […] I wanted to ignore the phone, not only because the spaghetti was nearly done, but because Claudio Abbado was bringing the London Symphony to its musical climax.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《贼喜鹊》序曲 · La gazza ladra: Overture</strong><a href="#track-magpie">聆听</a></div><p class="name" lang="ja">ロッシーニ『泥棒かささぎ』序曲</p><p>罗西尼 1817 年歌剧的序曲，以军鼓滚奏开场。小说开篇点名克劳迪奥·阿巴多指挥伦敦交响乐团，后文把它与托斯卡尼尼的演绎并置。</p></div></div></article>
+<article class="scene" id="scene2"><h4>回望厨房</h4><p>电话还在继续，锅里冒着白汽，《贼喜鹊》仍未播完。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">面条锅白气蒸腾，克劳迪奥·阿巴多继续指挥《贼喜鹊》。</dd></div><div><dt>日文原文</dt><dd lang="ja">スパゲティーの鍋からは白い湯気が立ちのぼり、アバドは『泥棒かささぎ』の指揮をつづけていた。</dd></div><div><dt>Rubin 英译 · 第一部第1章</dt><dd lang="en">The spaghetti pot was steaming nicely, and Claudio Abbado was still conducting The Thieving Magpie.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《贼喜鹊》序曲 · La gazza ladra: Overture</strong><a href="#track-magpie">聆听</a></div><p class="name" lang="ja">ロッシーニ『泥棒かささぎ』序曲</p><p>罗西尼 1817 年歌剧的序曲，以军鼓滚奏开场。小说开篇点名克劳迪奥·阿巴多指挥伦敦交响乐团，后文把它与托斯卡尼尼的演绎并置。</p></div></div></article>
+<article class="scene" id="scene3"><h4>笠原的收录机</h4><p>笠原在院子里播放一段未署名的硬摇滚。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">收录机扩音器正以低音传出节奏强烈的硬摇滚乐。</dd></div><div><dt>日文原文</dt><dd lang="ja">ラジオ・カセットのスピーカーからはハード・ロックが小さな音で流れていた。</dd></div><div><dt>Rubin 英译 · 第一部第1章</dt><dd lang="en">The boom box was playing hard-rock music at low volume.</dd></div></dl></details><div class="objects"></div></article>
+</section>
+<section class="chapter empty" id="ch-1-02"><h3>第2章 · 满月与日食、仓房中死去的马们</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-1-03"><h3>第3章 · 加纳马耳他的帽子、果汁冰淇淋色调与艾伦·金斯伯格与十字军</h3>
+<article class="scene" id="scene4"><h4>想到马耳他岛</h4><p>马耳他问冈田是否去过那座岛，他想起一首自己很不喜欢的小号曲。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">我关于马耳他岛的知识，仅限于哈布·阿尔巴特演奏的《马耳他岛的砂砾》。</dd></div><div><dt>日文原文</dt><dd lang="ja">僕がマルタ島について知っているのは、ハーブ・アルパートの演奏した『マルタ島の砂』だけだったが、これは掛け値なしにひどい曲だった。</dd></div><div><dt>Rubin 英译 · 第一部第3章</dt><dd lang="en">All I knew about Malta was the Herb Alpert performance of “The Sands of Malta,” an authentic stinker of a song.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《马耳他岛的沙》 · The Maltese Melody</strong><a href="#track-malta">聆听</a></div><p class="name" lang="ja">ハーブ・アルパート『マルタ島の砂』</p><p>这首小号轻音乐由赫布·阿尔珀特与提华纳铜管乐队录制。《马耳他岛的砂砾》和 The Sands of Malta 是小说里的叫法，发行曲名是 The Maltese Melody。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-1-04"><h3>第4章 · 高塔与深井、或远离诺门坎</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-1-05"><h3>第5章 · 柠檬糖中毒、不能飞的鸟与干涸的井</h3>
+<article class="scene" id="scene5"><h4>熨衣板旁的《塔拉主题曲》</h4><p>冈田去取遗忘的领带。店主一边熨衬衫一边随着珀西·费思乐团的录音吹口哨。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">店主是个四十五六岁的瘦男人，正在用货架上的收录机听The Percy Faith交响乐团的磁带。 […] 管弦乐队正驱使华丽的弦乐器演奏《Tara&#x27;s Theme》，店主在里边一面随音乐吹口哨一面欢快地用蒸气熨斗熨烫衬衣。</dd></div><div><dt>日文原文</dt><dd lang="ja">クリーニング店の主人は額に深いしわのある四十代後半のやせた男で、棚の上に置いたラジオ・カセットでパーシー・フェイス・オーケストラのテープを聴いていた。 […] オーケストラはその華麗なストリングスを駆使して『タラのテーマ』を演奏していた。</dd></div><div><dt>Rubin 英译 · 第一部第5章</dt><dd lang="en">The owner—a thin man in his late forties, with deep wrinkles in his forehead—was listening to a tape of the Percy Faith orchestra on a boom box that had been set on a shelf. […] The orchestra was performing “Tara’s Theme,” making the most of its lush string section.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《塔拉主题曲》 · Tara’s Theme</strong><a href="#track-tara">聆听</a></div><p class="name" lang="ja">パーシー・フェイス・オーケストラ『タラのテーマ』</p><p>原为马克斯·斯坦纳给《乱世佳人》写的主题。洗衣店响起的是珀西·费思乐团的弦乐版本。</p></div></div></article>
+<article class="scene" id="scene6"><h4>洗衣店放《夏日之恋》</h4><p>店主往里间找领带时，换成了《夏日之恋》的主题旋律。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">他关掉蒸气熨斗，把它竖放在熨衣板上，随磁带吹着《夏日之恋》口哨，在里面房间的货架上“窸窸窣窣”搜寻着。</dd></div><div><dt>日文原文</dt><dd lang="ja">彼はアイロンのスイッチを切ってアイロン台の上に立て、『夏の日の恋』をテープにあわせて口笛で吹きながら、奥の部屋の棚をごそごそと探していた。</dd></div><div><dt>Rubin 英译 · 第一部第5章</dt><dd lang="en">He switched off his iron, set it on the ironing board, and, whistling along with the theme from A Summer Place, started to rummage through the shelves in the back room.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《夏日之恋》 · Theme from A Summer Place</strong><a href="#track-summer">聆听</a></div><p class="name" lang="ja">パーシー・フェイス・オーケストラ『夏の日の恋』</p><p>马克斯·斯坦纳为电影《避暑地的故事》所写。珀西·费思的器乐录音把它变成独立于原片流传的热门单曲。</p></div></div></article>
+<article class="scene" id="scene7"><h4>高中时看的连映</h4><p>主题曲唤起冈田与女友看电影的回忆。康妮·弗朗西丝在这段以电影主演的身份出现，两种电影名的差异保留在三语对照中。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">那是旧片重映，大约是同克尼·弗朗希思的《诱惑少年》(“Boy Hunt”)两部连起来放的。</dd></div><div><dt>日文原文</dt><dd lang="ja">リヴァイヴァルで、たしかコニー・フランシスの『ボーイハント』と二本立てだった。</dd></div><div><dt>Rubin 英译 · 第一部第5章</dt><dd lang="en">We saw it in a revival theater on a double bill with Connie Francis’s Follow the Boys.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>康妮·弗朗西丝 · Connie Francis</strong><a href="#track-connie">聆听</a></div><p class="name" lang="ja">コニー・フランシス</p><p>美国流行歌手，亦出演音乐电影。日文的《ボーイハント》对应 Where the Boys Are，英译改成她主演的另一部影片 Follow the Boys，歌单补选其代表作。</p></div></div></article>
+<article class="scene" id="scene8"><h4>空宅院子里的口哨</h4><p>冈田坐在石鸟附近，不知不觉吹出开篇的序曲。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">好半天没意识到吹的什么曲子，但那是罗西尼的《贼喜鹊》序曲。</dd></div><div><dt>日文原文</dt><dd lang="ja">でもそれはロッシーニの『泥棒かささぎ』の序曲だった。</dd></div><div><dt>Rubin 英译 · 第一部第5章</dt><dd lang="en">At first I was unaware of what tune I was whistling, but then I realized it was the overture to Rossini’s Thieving Magpie, the same tune I had been whistling when the strange woman called as I was cooking spaghetti.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《贼喜鹊》序曲 · La gazza ladra: Overture</strong><a href="#track-magpie">聆听</a></div><p class="name" lang="ja">ロッシーニ『泥棒かささぎ』序曲</p><p>罗西尼 1817 年歌剧的序曲，以军鼓滚奏开场。小说开篇点名克劳迪奥·阿巴多指挥伦敦交响乐团，后文把它与托斯卡尼尼的演绎并置。</p></div></div></article>
+</section>
+<section class="chapter" id="ch-1-06"><h3>第6章 · 冈田久美子如何生长、绵谷升如何生长</h3>
+<article class="scene" id="scene9"><h4>久美子家的钢琴</h4><p>父母常提起姐姐善于弹琴。姐姐去世后，久美子也被要求学钢琴，作品未具名。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">不仅如此，还每有机会就提起死去的姐姐，说她如何漂亮，如何聪明伶俐，如何惹人喜爱，如何懂得体贴人，如何会弹钢琴。 […] 知道么，也让我学钢琴来着，因为姐姐死后留下一架钢琴在家里。</dd></div><div><dt>日文原文</dt><dd lang="ja">どんなに思いやりがあって、どんなにうまくピアノを弾いたか。 […] ねえ、私もピアノを習わされたのよ。</dd></div><div><dt>Rubin 英译 · 第一部第6章</dt><dd lang="en">They’d talk about my dead sister every chance they got: how pretty she was, how smart, how much everybody liked her, what a thoughtful person she was, how well she played the piano. […] And then they made me take piano lessons!</dd></div></dl></details><div class="objects"></div></article>
+<article class="scene" id="scene10"><h4>和绵谷升无话可说</h4><p>冈田用一个反常的比喻写两人如何无法沟通：多尔菲只用音色向达赖喇嘛解释机油。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">较之我们的所谓交谈，艾里克·杜尔菲通过低音单簧管音色的变化来向行将就木的达赖喇嘛讲解选择汽车发动机油的重要性或许多少有益且有效一些。</dd></div><div><dt>日文原文</dt><dd lang="ja">死の床にあるダライ・ラマに向かって、エリック・ドルフィーがバス・クラリネットの音色の変化によって、自動車のエンジン・オイルの選択の重要性を説いている方が、あるいは我々の会話よりはいくぶん有益で効果的だったかもしれない。</dd></div><div><dt>Rubin 英译 · 第一部第6章</dt><dd lang="en">If the Dalai Lama were on his deathbed and the jazz musician Eric Dolphy were to try to explain to him the importance of choosing one’s engine oil in accordance with changes in the sound of the bass cla…</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>埃里克·多尔菲 · Eric Dolphy</strong><a href="#track-dolphy">聆听</a></div><p class="name" lang="ja">エリック・ドルフィー</p><p>美国爵士多乐器手，以中音萨克斯、长笛和低音单簧管见长。小说借他富于变化的低音单簧管音色形容两人交谈的困难。</p></div></div></article>
+</section>
+<section class="chapter" id="ch-1-07"><h3>第7章 · 幸福的洗衣店、加纳克里他的出现</h3>
+<article class="scene" id="scene11"><h4>出门时穿的黄色广告衫</h4><p>久美子带回唱片公司的宣传 T 恤，冈田穿它去洗衣店。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">我穿上薄些的绿色棉布裤，蹬上网球鞋，套上久美子从哪里拿回来的为唱片公司做广告用的范·海伦黄色T恤，抱起衬衫裙子走出家门。</dd></div><div><dt>日文原文</dt><dd lang="ja">僕はグリーンの薄手の綿のズボンに、いつものテニスシューズを履き、クミコがどこかでもらってきたレコード会社の宣伝用のヴァン・ヘイレンの黄色いＴシャツを着て、ブラウスとスカートを抱えて家を出た。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">I left the house carrying Kumiko’s blouse and skirt and wearing a pair of thin green cotton pants, my usual tennis shoes, and the yellow Van Halen promotional T-shirt that Kumiko had received from a record company.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>范·海伦 · Van Halen</strong><a href="#track-vanhalen">聆听</a></div><p class="name" lang="ja">ヴァン・ヘイレン</p><p>以埃迪·范·海伦的吉他演奏著称的美国硬摇滚乐队。书中出现的是唱片公司的宣传 T 恤。</p></div></div></article>
+<article class="scene" id="scene12"><h4>店里的两首安迪·威廉姆斯</h4><p>进门时一首刚结束，另一首接上。两首各有独立的录音链接。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">我推开门时《夏威夷婚曲》刚完，正接着放《加拿大落日》。</dd></div><div><dt>日文原文</dt><dd lang="ja">僕がドアを開けたときにはちょうど『ハワイアン・ウェディング・ソング』が終わって、『カナディアン・サンセット』が始まったところだった。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">“Hawaiian Wedding Song” was just ending as I walked in, and “Canadian Sunset” started.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《夏威夷婚曲》 · The Hawaiian Wedding Song</strong><a href="#track-hawaiian">聆听</a></div><p class="name" lang="ja">アンディ・ウィリアムス『ハワイアン・ウェディング・ソング』</p><p>源自夏威夷作曲家 Charles E. King 的《Ke Kali Nei Au》。洗衣店播放的是安迪·威廉姆斯的英语录音。</p></div><div class="object"><div class="object-heading"><strong>《加拿大落日》 · Canadian Sunset</strong><a href="#track-sunset">聆听</a></div><p class="name" lang="ja">アンディ・ウィリアムス『カナディアン・サンセット』</p><p>埃迪·海伍德创作的旋律，安迪·威廉姆斯录过演唱版。冈田骑车时不自觉吹的也是这首曲子。</p></div></div></article>
+<article class="scene" id="scene13"><h4>货架上的磁带收藏</h4><p>货架上看得见三组艺人署名。中文版用书名号把它们排得像三首曲名。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">货架上堆积的盒式音乐磁带中部分曲名可以看清，如《塞吉奥·梅迪斯》、《贝尔特·肯普斐特》和《101弦乐》。</dd></div><div><dt>日文原文</dt><dd lang="ja">棚の上に積まれたカセット・テープ・コレクションの中には〈セルジオ・メンデス〉とか〈ベルト・ケンプフェルト〉とか〈１０１ストリングス〉といった名前が見えた。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">In the pile of tapes on the shelf, I spotted such names as Sergio Mendes, Bert Kaempfert, and 101 Strings.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>塞尔吉奥·门德斯 · Sérgio Mendes</strong><a href="#track-mendes">聆听</a></div><p class="name" lang="ja">セルジオ・メンデス</p><p>巴西钢琴家与乐队领袖，以把巴西流行音乐带入美国大众市场闻名。中文版把磁带上的人名排成了曲名。</p></div><div class="object"><div class="object-heading"><strong>贝特·肯普费尔特 · Bert Kaempfert</strong><a href="#track-kaempfert">聆听</a></div><p class="name" lang="ja">ベルト・ケンプフェルト</p><p>德国乐队领队、作曲家和唱片制作人，以器乐轻音乐录音广为人知。小说只点出磁带上的名字。</p></div><div class="object"><div class="object-heading"><strong>101 弦乐团 · 101 Strings Orchestra</strong><a href="#track-strings">聆听</a></div><p class="name" lang="ja">１０１ストリングス</p><p>以大编制弦乐和录制通俗管弦乐著称的唱片企划。洗衣店里的磁带印着这个署名。</p></div></div></article>
+<article class="scene" id="scene14"><h4>冈田想象的另一种店主</h4><p>他想象喜欢自由爵士的听众也开洗衣店，会不会像眼前这名店主一样快乐。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">我不由心想，难道真有Albert Ayler、Don Cherry和Cecil Taylor的热烈追随者成为站前商业街洗衣店主人这类故事吗？</dd></div><div><dt>日文原文</dt><dd lang="ja">彼はおそらくイージーリスニング・ミュージックのマニアなのだ。アルバート・アイラーやドン・チェリーやセシル・テイラーの熱烈な信奉者が駅前の商店街のクリーニング屋の主人になるというようなことは果してあるのだろうか、と僕はふと思った。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">It suddenly occurred to me that true believers in hard-driving jazz—Albert Ayler, Don Cherry, Cecil Taylor—could never become owners of cleaning shops in malls across from railroad stations.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>阿尔伯特·艾勒 · Albert Ayler</strong><a href="#track-ayler">聆听</a></div><p class="name" lang="ja">アルバート・アイラー</p><p>美国自由爵士萨克斯手，其演奏常把粗粝的音色与近似圣歌的旋律并置。他是冈田想象中的反例之一。</p></div><div class="object"><div class="object-heading"><strong>唐·切里 · Don Cherry</strong><a href="#track-cherry">聆听</a></div><p class="name" lang="ja">ドン・チェリー</p><p>与奥内特·科尔曼合作的美国爵士小号手，后来把各地音乐带进自己的作品。此处指爵士乐手。</p></div><div class="object"><div class="object-heading"><strong>塞西尔·泰勒 · Cecil Taylor</strong><a href="#track-taylor">聆听</a></div><p class="name" lang="ja">セシル・テイラー</p><p>美国自由爵士钢琴家，以密集、打击乐般的触键著称。冈田把他的听众与洗衣店主的轻音乐趣味相比。</p></div></div></article>
+<article class="scene" id="scene15"><h4>写字工整的店主</h4><p>冈田再提安迪·威廉姆斯，称赞这位既写字工整又喜欢威廉姆斯的店主。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">我喜欢字迹工整的洗衣店主，此外若再爱好安迪·威廉姆斯，简直是无可挑剔。</dd></div><div><dt>日文原文</dt><dd lang="ja">その上にアンディ・ウィリアムスを愛好するならもう言うことはない。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">And if they like Andy Williams, so much the better.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>安迪·威廉姆斯 · Andy Williams</strong></div><p class="name" lang="ja">アンディ・ウィリアムス</p><p>美国流行歌手。小说还明确写出洗衣店放的两首录音，两首均收入聆听曲目。</p></div></div></article>
+<article class="scene" id="scene16"><h4>赶去上班的人</h4><p>冈田再看到年龄相仿的上班族，并留意到他们没有人穿同样的范·海伦 T 恤。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">我见到不少同我年龄相仿的职员模样的人，却没有一个人身穿范·海伦T恤。</dd></div><div><dt>日文原文</dt><dd lang="ja">僕と同じ年頃のサラリーマン風の男も沢山見かけたが、誰もヴァン・ヘイレンのＴシャツなんか着ていなかった。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">I saw lots of men my age, but not one of them wore a Van Halen T-shirt.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>范·海伦 · Van Halen</strong><a href="#track-vanhalen">聆听</a></div><p class="name" lang="ja">ヴァン・ヘイレン</p><p>以埃迪·范·海伦的吉他演奏著称的美国硬摇滚乐队。书中出现的是唱片公司的宣传 T 恤。</p></div></div></article>
+<article class="scene" id="scene17"><h4>骑车回家途中</h4><p>冈田自己吹起洗衣店刚听过的一首。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">骑自行车回家途中，我情不自禁地用口哨吹起了《加拿大落日》。</dd></div><div><dt>日文原文</dt><dd lang="ja">自転車に乗って家に帰る途中、僕は知らず知らずのうちに『カナディアン・サンセット』を口笛で吹いていた。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">Heading home on my bike, I found myself whistling “Canadian Sunset.”</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《加拿大落日》 · Canadian Sunset</strong><a href="#track-sunset">聆听</a></div><p class="name" lang="ja">アンディ・ウィリアムス『カナディアン・サンセット』</p><p>埃迪·海伍德创作的旋律，安迪·威廉姆斯录过演唱版。冈田骑车时不自觉吹的也是这首曲子。</p></div></div></article>
+<article class="scene" id="scene18"><h4>整理家务后的广播</h4><p>加纳克里他来之前，冈田打开调频广播，听到迈克尔·杰克逊。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">打开调频收音机，迈克尔·杰克逊正在唱《比利·金》。</dd></div><div><dt>日文原文</dt><dd lang="ja">ＦＭ放送をつけるとマイケル・ジャクソンが『ビリー・ジーン』を歌っていた。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">Michael Jackson was singing “Billy Jean.” I thought about the sisters Malta Kano and Creta Kano.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《比莉·珍》 · Billie Jean</strong><a href="#track-billie">聆听</a></div><p class="name" lang="ja">マイケル・ジャクソン『ビリー・ジーン』</p><p>迈克尔·杰克逊收录在《Thriller》的歌曲，标准发行拼法是 Billie Jean。所用中译作《比利·金》，英译本这处印作 Billy Jean。</p></div></div></article>
+<article class="scene" id="scene19"><h4>加纳克里他的登场</h4><p>她的妆发让冈田想起六十年代初的美国流行歌曲，像是一拿起话筒就要唱起来。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">若让她拿起麦克风，很可能径自唱起《安琪儿乔尼》。</dd></div><div><dt>日文原文</dt><dd lang="ja">マイクを持たせたら、そのまま『ジョニー・エンジェル』を歌いだしそうだった。</dd></div><div><dt>Rubin 英译 · 第一部第7章</dt><dd lang="en">She looked ready to belt out “Johnny Angel” if you put a mike in her hand.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《约翰尼·安琪儿》 · Johnny Angel</strong><a href="#track-johnny">聆听</a></div><p class="name" lang="ja">『ジョニー・エンジェル』</p><p>谢莉·法芭莱斯 1962 年的热门单曲。小说用这首歌联想到加纳克里他六十年代初的装扮。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-1-08"><h3>第8章 · 加纳克里他的长话、关于痛苦的考察</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-1-09"><h3>第9章 · 电气的绝对不足与暗渠、笠原May关于假发的考察</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-1-10"><h3>第10章 · 魔感、浴缸中的死、遗物分发者</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-1-11"><h3>第11章 · 间宫中尉的出现、温沼来客、香水</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-1-12"><h3>第12章 · 间宫中尉的长话（其一）</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-1-13"><h3>第13章 · 间宫中尉的长话（其二）</h3>
+<article class="scene" id="scene20"><h4>马队里的低唱</h4><p>间宫中尉回忆，北行的队伍里，一名蒙古士兵低声唱着未具名的曲子。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">我前面的蒙古兵低声唱着旋律单调的小曲。</dd></div><div><dt>日文原文</dt><dd lang="ja">私のすぐ前にいた蒙古兵は小さな低い声で、単調なメロディーの歌を歌っておりました。</dd></div><div><dt>Rubin 英译 · 第一部第13章</dt><dd lang="en">The soldier just in front of me kept singing some monotonous melody in a voice that was barely audible.</dd></div></dl></details><div class="objects"></div></article>
+</section>
+</section>
+<section class="book-part" id="part2"><h2>第二部 · 预言鸟篇</h2>
+<section class="chapter" id="ch-2-01"><h3>第1章 · 尽可能具体的事情、文学里的食欲</h3>
+<article class="scene" id="scene21"><h4>再煮意大利面</h4><p>调频广播里换成巴赫。冈田觉得演奏极好，却越听越心烦，最终关掉广播。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">调频收音机正在播放巴赫的无伴奏小提琴奏鸣曲，技艺炉火纯青，但里面似乎有一种令人浮躁的东西。</dd></div><div><dt>日文原文</dt><dd lang="ja">ＦＭ放送はバッハの無伴奏のヴァイオリン・ソナタを放送していた。</dd></div><div><dt>Rubin 英译 · 第二部第1章</dt><dd lang="en">The radio was playing an unaccompanied violin sonata by Bach.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>巴赫的无伴奏小提琴奏鸣曲 · Bach’s unaccompanied violin sonata</strong><a href="#track-bach-violin">聆听</a></div><p class="name" lang="ja">バッハの無伴奏のヴァイオリン・ソナタ</p><p>巴赫的无伴奏小提琴作品组由三首奏鸣曲和三首帕蒂塔组成。书中未给编号，歌单以第一奏鸣曲首乐章为例。</p></div></div></article>
+<article class="scene" id="scene22"><h4>事故现场旁的洗衣店</h4><p>门外还有事故的痕迹，店内依旧熨衣、放音乐。竖琴曲让冈田想到海边。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">乐曲是《退潮》，罗伯特·马科思威尔的竖琴。</dd></div><div><dt>日文原文</dt><dd lang="ja">曲は『ひき潮』だった。 […] ロバート・マックスウェルのハープ。</dd></div><div><dt>Rubin 英译 · 第二部第1章</dt><dd lang="en">The song was “Ebb Tide.” Robert Maxwell, harp.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《退潮》 · Ebb Tide</strong><a href="#track-ebb">聆听</a></div><p class="name" lang="ja">ロバート・マックスウェル『ひき潮』</p><p>竖琴家罗伯特·麦克斯韦尔参与创作并录制这首曲子。洗衣店播的是他的竖琴演奏。</p></div></div></article>
+<article class="scene" id="scene23"><h4>一个人的咖啡馆</h4><p>墙上的小音箱放着披头士歌曲的管弦乐改编，冈田继续想象自己走向海浪。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">墙上的小音箱正在播放大型管弦乐队的披头士《八天一星期》。</dd></div><div><dt>日文原文</dt><dd lang="ja">壁の上の小さなスピーカーが、大編成のオーケストラ用に編曲されたビートルズの『エイト・デイズ・ア・ウィーク』を流していた。</dd></div><div><dt>Rubin 英译 · 第二部第1章</dt><dd lang="en">Small wall-mounted speakers were playing an orchestrated version of the Beatles’ “Eight Days a Week.” I thought about the seashore again.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《一周八天》 · Eight Days a Week</strong><a href="#track-eight">聆听</a></div><p class="name" lang="ja">ビートルズ『エイト・デイズ・ア・ウィーク』</p><p>披头士 1964 年《Beatles for Sale》里的歌。咖啡馆播的是未署名的大型管弦乐改编，歌单选披头士的录音。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-2-02"><h3>第2章 · 这一章里好消息一个没有</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-2-03"><h3>第3章 · 绵谷升的话、下流岛上的下流猴</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-2-04"><h3>第4章 · 失却的宠幸、意识娼妇</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-2-05"><h3>第5章 · 远方街市的风景、永远的弯月、固定的绳梯</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-2-06"><h3>第6章 · 遗产继承、关于水母的研究、近似乖戾感的感觉</h3>
+<article class="scene" id="scene24"><h4>公园远处的萨克斯</h4><p>冈田与久美子坐在长椅上，远处有人练习音阶。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">一个身段苗条的漂亮女孩在遛一条长毛大狗，头戴礼帽的老人看着荡秋千的孙女，几对情侣和我们同样坐在长椅上，有人在远处练习萨克斯管音阶。</dd></div><div><dt>日文原文</dt><dd lang="ja">遠くの方で誰かがサキソフォンの音階練習をしていた。</dd></div><div><dt>Rubin 英译 · 第二部第6章</dt><dd lang="en">Off in the distance, someone was practicing scales on a saxophone.</dd></div></dl></details><div class="objects"></div></article>
+</section>
+<section class="chapter" id="ch-2-07"><h3>第7章 · 关于妊娠的回想与对话、有关痛苦的实验性考察</h3>
+<article class="scene" id="scene25"><h4>札幌地下酒吧</h4><p>未署名的歌手弹吉他、唱自己写的歌，演出结束后表演烛火魔术。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">酒柜旁边有个不大的舞台，一个戴眼镜的瘦男人在台上弹着吉他唱歌。 […] 间歇时歌手介绍说这些歌曲均由他自己作词作曲。</dd></div><div><dt>日文原文</dt><dd lang="ja">バーの脇には小さなステージがあって、眼鏡をかけた瘦せた男がそこでギターを弾きながら歌を歌っていた。 […] 曲の合間に彼は、それらの曲は自分でぜんぶ作詞作曲したのだと説明した。</dd></div><div><dt>Rubin 英译 · 第二部第7章</dt><dd lang="en">There was a small stage next to the bar, and on it was a slim man with glasses, playing a guitar and singing. […] Between songs, the man explained that the music was all his own.</dd></div></dl></details><div class="objects"></div></article>
+</section>
+<section class="chapter" id="ch-2-08"><h3>第8章 · 欲望之根、208房间、破壁而过</h3>
+<article class="scene" id="scene26"><h4>208 房间外</h4><p>男侍吹起序曲开头有鼓声的一段。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">他时而吹一声口哨，吹的是《贼喜鹊》序曲，开头鼓点连击那部分。</dd></div><div><dt>日文原文</dt><dd lang="ja">『泥棒かささぎ』の序曲だった。</dd></div><div><dt>Rubin 英译 · 第二部第8章</dt><dd lang="en">It was the overture to The Thieving Magpie, the opening where the drums come in.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《贼喜鹊》序曲 · La gazza ladra: Overture</strong><a href="#track-magpie">聆听</a></div><p class="name" lang="ja">ロッシーニ『泥棒かささぎ』序曲</p><p>罗西尼 1817 年歌剧的序曲，以军鼓滚奏开场。小说开篇点名克劳迪奥·阿巴多指挥伦敦交响乐团，后文把它与托斯卡尼尼的演绎并置。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-2-09"><h3>第9章 · 井与星、绳梯是怎样消失的</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-2-10"><h3>第10章 · 笠原May关于人的死与进化的考察、别处制作的东西</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-2-11"><h3>第11章 · 作为疼痛的饥饿感、久美子的长信、预言鸟</h3>
+<article class="scene" id="scene27"><h4>深夜电台的两部作品</h4><p>弦乐小夜曲结束后是舒曼的钢琴小品。女播音员报出曲名，「预言鸟」也出现在这一章和第二部的标题中。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">”我应道。柴可夫斯基的弦乐小夜曲结束后，来了一段像是舒曼的小夜曲。 […] 演奏完毕，女播音员说是《森林景色》第七曲“预言鸟”。</dd></div><div><dt>日文原文</dt><dd lang="ja">「いいよ、べつに」と僕は言った。チャイコフスキーの弦楽セレナーデが終わったあとで、シューマンのものらしい小曲がかかった。 […] 演奏が終わったあとで女性のアナウンサーがそれを『森の情景』の第七曲『予言する鳥』だと言った。</dd></div><div><dt>Rubin 英译 · 第二部第11章</dt><dd lang="en">Really.” I’d answer, “That’s OK, no big deal.” When Tchaikovsky’s Serenade for Strings ended, a little piano piece came on that sounded like something by Schumann. […] When it was over, the female announcer said it had been the seventh of Schumann’s Forest Scenes, titled “Bird as Prophet.” I imagined Kumiko twisting her hips beneath the other man, raising her legs, planting her fingernails in his back, drooling on the sheets.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《C 大调弦乐小夜曲》 · Serenade for Strings, Op. 48</strong><a href="#track-tchaikovsky">聆听</a></div><p class="name" lang="ja">チャイコフスキーの弦楽セレナーデ</p><p>柴可夫斯基于 1880 年写的四乐章弦乐作品。小说广播未说明播了哪个乐章，歌单选第二乐章《圆舞曲》作为入口。</p></div><div class="object"><div class="object-heading"><strong>《预言鸟》 · Vogel als Prophet / Bird as Prophet</strong><a href="#track-schumann">聆听</a></div><p class="name" lang="ja">シューマン『森の情景』第７曲「予言する鳥」</p><p>舒曼钢琴组曲《森林情景》Op. 82 的第七首。它由广播员报出，也成为小说第二部的标题。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-2-12"><h3>第12章 · 刮须时发现的、醒来时发现的</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-2-13"><h3>第13章 · 加纳克里他未讲完的话</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-2-14"><h3>第14章 · 加纳克里他的新起点</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-2-15"><h3>第15章 · 正确的名字、夏日清晨浇以色拉油的燃烧物、不正确的隐喻</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-2-16"><h3>第16章 · 笠原May家发生的唯一不妙的事、笠原May关于烂泥式能源的考察</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-2-17"><h3>第17章 · 最简单的事、形式洗练的复仇、吉他盒里的东西</h3>
+<article class="scene" id="scene28"><h4>想起札幌的歌手</h4><p>在新宿看到提吉他盒的男人，冈田回想三年前听他唱歌。曲目和艺名在回忆中没有补出。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">三年前你怕是在札幌唱过歌吧，我在那里听过你的歌——想必我会这样说。</dd></div><div><dt>日文原文</dt><dd lang="ja">あなたはたしか三年ほど前に札幌で歌っていましたね、そこであなたの歌を聴いたんですよ、と僕は言うだろう。</dd></div><div><dt>Rubin 英译 · 第二部第16章</dt><dd lang="en">I would say something like, “You were singing three years ago in Sapporo, weren’t you?</dd></div></dl></details><div class="objects"></div></article>
+</section>
+<section class="chapter" id="ch-2-18"><h3>第18章 · 来自克里特岛的信、从世界边缘跌落的人、好消息是以小声告知的</h3>
+<article class="scene" id="scene29"><h4>又回到站前洗衣店</h4><p>店主还在熨衬衫。冈田特意听出巴卡拉克和熟悉的曲名；英译本没有这一章的对应场景。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">此时放唱的是巴特·巴卡拉克，曲名是《通往圣约瑟的路》。</dd></div><div><dt>日文原文</dt><dd lang="ja">そのときかかっていたのは、バート・バカラック、曲は懐かしい『サン・ホセへの道』だった。</dd></div><div><dt>Rubin 英译</dt><dd lang="zh-CN">第二部第18章的这一场景未收入英译本。</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《去圣何塞的路怎么走》 · Do You Know the Way to San Jose</strong><a href="#track-sanjose">聆听</a></div><p class="name" lang="ja">バート・バカラック『サン・ホセへの道』</p><p>伯特·巴卡拉克作曲、哈尔·戴维作词，迪翁·沃里克的演唱使歌曲成名。小说写洗衣店放的是巴卡拉克。</p></div></div></article>
+<article class="scene" id="scene30"><h4>十月中旬的游泳池</h4><p>游泳池放着弗兰克·辛纳屈的旧歌，冈田在游泳时看见幻影。中译用「弗兰克」和「古典」，日文保留了全名与两首英文歌的音译。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">游泳池平时总是播放背景音乐，那天播放的是弗兰克，大约是《梦》和《少女的忧郁》等古典。</dd></div><div><dt>日文原文</dt><dd lang="ja">そのプールではいつもバックグラウンド・ミュージックが流れているのだが、その時にかかっていたのはフランク・シナトラだった。 […] 『ドリーム』とか『リトル・ガール・ブルー』といったような古い唄だ。</dd></div><div><dt>Rubin 英译</dt><dd lang="zh-CN">第二部第18章的这一场景未收入英译本。</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《梦》 · Dream</strong><a href="#track-dream">聆听</a></div><p class="name" lang="ja">フランク・シナトラ『ドリーム』</p><p>约翰尼·默瑟写的流行标准曲，弗兰克·辛纳屈录过。游泳池段落以这首和《Little Girl Blue》举例，英译省去了该段。</p></div><div class="object"><div class="object-heading"><strong>《忧郁的小女孩》 · Little Girl Blue</strong><a href="#track-little-blue">聆听</a></div><p class="name" lang="ja">フランク・シナトラ『リトル・ガール・ブルー』</p><p>理查德·罗杰斯作曲、洛伦兹·哈特作词。弗兰克·辛纳屈的录音可在《Songs for Young Lovers》中听到。</p></div></div></article>
+</section>
+</section>
+<section class="book-part" id="part3"><h2>第三部 · 捕鸟人篇</h2>
+<section class="chapter empty" id="ch-3-01"><h3>第1章 · 笠原May的视点</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-02"><h3>第2章 · 上吊宅院之谜</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-03"><h3>第3章 · 冬天里的拧发条鸟</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-04"><h3>第4章 · 冬眠醒来、另一枚名片、钱的无名性</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-05"><h3>第5章 · 深夜怪事</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-3-06"><h3>第6章 · 买新鞋、返回家中的</h3>
+<article class="scene" id="scene31"><h4>会客室里的四重奏</h4><p>冈田等候时听到一段四重奏，猜是海顿。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">不知藏于何处的音箱低声淌出海顿的四重奏。</dd></div><div><dt>日文原文</dt><dd lang="ja">どこかに埋めこまれたスピーカーからはハイドンのカルテットが小さな音で流れていた。</dd></div><div><dt>Rubin 英译 · 第三部第4章</dt><dd lang="en">From hidden speakers, at low volume, flowed the strains of a Haydn quartet.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>海顿的四重奏 · Haydn quartet</strong><a href="#track-haydn-quartet">聆听</a></div><p class="name" lang="ja">ハイドンのカルテット</p><p>藏在会客室里的音箱低声播放，冈田对作曲者也保留了一点疑问。歌单以海顿《云雀》四重奏首乐章为例。</p></div></div></article>
+<article class="scene" id="scene32"><h4>四重奏之后</h4><p>短暂的安静过后，音箱开始放疑似巴赫的羽管键琴曲。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">沉默有时，这回响起大约是巴赫的羽管键琴（约摸是巴赫，还是没有百分之百把握）。</dd></div><div><dt>日文原文</dt><dd lang="ja">しばしの沈黙があって、今度はバッハのハープシコード曲らしきもの（たぶんバッハだと思うのだが、やはり百パーセントの確信はない）が始まった。</dd></div><div><dt>Rubin 英译 · 第三部第4章</dt><dd lang="en">After a short pause, some kind of Bach harpsichord piece started (though I couldn’t have sworn this was Bach, either).</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>疑似巴赫的羽管键琴曲 · A possible Bach harpsichord piece</strong><a href="#track-bach-harpsichord">聆听</a></div><p class="name" lang="ja">バッハのハープシコード曲らしきもの</p><p>海顿之后响起的羽管键琴曲，冈田只猜是巴赫。歌单以羽管键琴录制的《哥德堡变奏曲》咏叹调为例。</p></div></div></article>
+</section>
+<section class="chapter" id="ch-3-07"><h3>第7章 · 细想之下即可知道的地方（笠原May视点之二）</h3>
+<article class="scene" id="scene33"><h4>笠原来信中的收录机</h4><p>她在宿舍听布鲁斯·斯普林斯廷。中译把人名换成了「慢四步爵士舞曲」，英译保留人名，并把这封信编号为她的第一封信。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">从家带来的两用机（大家伙，还记得吧）放在板架上，现在放的是慢四步爵士舞曲。</dd></div><div><dt>日文原文</dt><dd lang="ja">）が棚にのっていて、今はブルース・スプリングスティーンがかかっています。</dd></div><div><dt>Rubin 英译 · 第三部第5章</dt><dd lang="en">Wind-Up Bird?), and I’ve got Bruce Springsteen on now.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>布鲁斯·斯普林斯廷 · Bruce Springsteen</strong><a href="#track-springsteen">聆听</a></div><p class="name" lang="ja">ブルース・スプリングスティーン</p><p>美国摇滚唱作人。笠原在宿舍听他的磁带，信里没有写具体的歌名。</p></div></div></article>
+</section>
+<section class="chapter" id="ch-3-08"><h3>第8章 · 肉豆蔻与肉桂</h3>
+<article class="scene" id="scene34"><h4>美容院里的钢琴独奏</h4><p>天花板扬声器放着基思·贾勒特的钢琴独奏。中译的「吉斯·查理德」可借英、日文确认。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">盆栽观叶植物点缀各处，天花板黑漆漆的扩音器中低声淌出吉斯·查理德不无饶舌的钢琴独奏曲。</dd></div><div><dt>日文原文</dt><dd lang="ja">あちこちに観葉植物の鉢が置かれ、天井の真っ黒なボーズのスピーカーからはキース・ジャレットのいささかまわりくどいソロピアノが小さな音で流れていた。</dd></div><div><dt>Rubin 英译 · 第三部第6章</dt><dd lang="en">Potted plants stood at various points on the floor, and from two black Bose speakers on the ceiling came the faint sounds of one of those wandering Keith Jarrett piano solos.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>基思·贾勒特 · Keith Jarrett</strong><a href="#track-jarrett">聆听</a></div><p class="name" lang="ja">キース・ジャレット</p><p>美国爵士钢琴家，以即兴钢琴独奏著称。理发店播放的是未具名的独奏，中文音译作「吉斯·查理德」。</p></div></div></article>
+<article class="scene" id="scene35"><h4>唱出香草的名字</h4><p>冈田把调料念成带旋律的句子。它与《斯卡伯勒集市》的副歌相合，是暗示而非明示曲名。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">“荷兰芹、鼠尾草、迷迭香、果石龙刍、百里香……”我唱歌般说道。</dd></div><div><dt>日文原文</dt><dd lang="ja">「パセリ、セイジ、ローズマリー、アンド、タイム……」と僕は歌うように言った。</dd></div><div><dt>Rubin 英译 · 第三部第6章</dt><dd lang="en">“Parsley, sage, rosemary, and thyme,” I said, with a hint of melody.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《斯卡伯勒集市》 · Scarborough Fair / Canticle</strong><a href="#track-scarborough">聆听</a></div><p class="name" lang="ja">『スカボロー・フェア』への暗示</p><p>「欧芹、鼠尾草、迷迭香和百里香」呼应英国民谣反复出现的一句。小说未写曲名或歌手，歌单采用 Simon &amp; Garfunkel 的版本。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-3-09"><h3>第9章 · 井底</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-3-10"><h3>第10章 · 袭击动物园（或不得要领的杀戮）</h3>
+<article class="scene" id="scene36"><h4>肉豆蔻讲起捕鸟人</h4><p>肉豆蔻由魔法救援联想到自己爱看的《魔笛》，并背出帕帕盖诺自报姓名的唱段。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">肉豆蔻微微一笑：“呃，这不有点像莫扎特的《魔笛》？ […] ‘我就是全国上下无人不晓的捕鸟人，就是帕帕基诺。</dd></div><div><dt>日文原文</dt><dd lang="ja">「ねえ、それってなんだかモーツァルトの『魔笛』みたいな話じゃない。 […] 『国じゅうに知らぬものなき鳥刺し男、パパゲーノとは俺のことだ』。</dd></div><div><dt>Rubin 英译 · 第三部第9章</dt><dd lang="en">“It’s kind of like The Magic Flute. […] I know the lines by heart: ‘I’m the birdcatcher, Papageno, known throughout the land.’ Ever seen it?”</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《魔笛》与捕鸟人咏叹调 · Die Zauberflöte: Der Vogelfänger bin ich ja</strong><a href="#track-flute">聆听</a></div><p class="name" lang="ja">モーツァルト『魔笛』「俺は鳥刺し」</p><p>莫扎特 1791 年的歌剧 K. 620。肉豆蔻背出帕帕盖诺的自我介绍，呼应他的登场咏叹调，也点出第三部题名。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-3-11"><h3>第11章 · 那么，下一个问题（笠原May视点之三）</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-12"><h3>第12章 · 这铁锹是真铁锹吗？（深夜怪事之二）</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-13"><h3>第13章 · M的秘密治疗</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-3-14"><h3>第14章 · 等待我的汉子、挥之不去的东西、人非岛屿</h3>
+<article class="scene" id="scene37"><h4>胡同里的电吉他</h4><p>冈田走过住家，一个十几岁的男孩在练习快段，曲名未具。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">一个十几岁的男孩儿在用调低音量的电子吉他练习快节奏小品。</dd></div><div><dt>日文原文</dt><dd lang="ja">ヴォリュームを落とした電気ギターで速いパッセージの練習をしている十代の少年がいて、二階の窓には机に向かって勉強をしている小さな女の子の生真面目な顔も見える。</dd></div><div><dt>Rubin 英译 · 第三部第13章</dt><dd lang="en">One teenage boy was practicing a fast passage on his electric guitar, with the volume turned down.</dd></div></dl></details><div class="objects"></div></article>
+</section>
+<section class="chapter" id="ch-3-15"><h3>第15章 · 肉桂奇特的手语、音乐的奉献</h3>
+<article class="scene" id="scene38"><h4>肉桂选弹的作曲家</h4><p>肉豆蔻回忆儿子自学钢琴，提到两名他爱弹的作曲家，以及浪漫派之后的两个例外。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">儿子喜欢音乐，想学钢琴，最初几个月跟专业老师学了基本指法，后来便不再接受正规教育，而只靠书本教程和录音带掌握了作为那个年龄的孩子来说相当有难度的演奏技巧。主要喜欢演奏巴赫和莫扎特，除普朗克和巴托克以外，对浪漫派以后的音乐几乎不感兴趣。</dd></div><div><dt>日文原文</dt><dd lang="ja">主にバッハとモーツァルトを好んで演奏し、プーランクとバルトークを例外にすれば、ロマン派以降の音楽を演奏することにはほとんど興味を示さなかった。</dd></div><div><dt>Rubin 英译 · 第三部第14章</dt><dd lang="en">He loved to play Bach and Mozart, and aside from Poulenc and Bartók, he showed little inclination to play anything beyond the Romantics.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>约翰·塞巴斯蒂安·巴赫 · Johann Sebastian Bach</strong><a href="#track-bach">聆听</a></div><p class="name" lang="ja">ヨハン・ゼバスティアン・バッハ</p><p>德国巴洛克作曲家。巴赫既是肉桂喜欢弹的作曲家之一，也在小说的其他场景中有点名作品。</p></div><div class="object"><div class="object-heading"><strong>沃尔夫冈·阿马德乌斯·莫扎特 · Wolfgang Amadeus Mozart</strong><a href="#track-mozart">聆听</a></div><p class="name" lang="ja">ヴォルフガング・アマデウス・モーツァルト</p><p>维也纳古典时期作曲家。肉桂偏爱他的作品，这段对话没有点名具体钢琴曲。</p></div><div class="object"><div class="object-heading"><strong>弗朗西斯·普朗克 · Francis Poulenc</strong><a href="#track-poulenc">聆听</a></div><p class="name" lang="ja">フランシス・プーランク</p><p>法国作曲家，「六人团」成员之一。他是肉桂愿意弹奏的浪漫派以后作曲家之一。</p></div><div class="object"><div class="object-heading"><strong>贝拉·巴托克 · Béla Bartók</strong><a href="#track-bartok">聆听</a></div><p class="name" lang="ja">ベーラ・バルトーク</p><p>匈牙利作曲家、钢琴家和民间音乐研究者。肉桂把他与普朗克列为其演奏曲目的一对例外。</p></div></div></article>
+<article class="scene" id="scene39"><h4>扫房做饭时反复放的磁带</h4><p>肉桂有时一连一周听同类作品，冈田听到记住旋律。林译的「贝瓦尔德」依日文、英译校为维瓦尔第。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">有一个星期只放罗西尼的宗教音乐，又一个星期只放贝瓦尔德的管乐协奏曲，其旋律我不知背熟了多少遍。</dd></div><div><dt>日文原文</dt><dd lang="ja">ある週はロッシーニの宗教曲のテープばかり聴いているし、ある週はヴィヴァルディの管楽器のコンチェルトのテープばかり聴いている。</dd></div><div><dt>Rubin 英译 · 第三部第14章</dt><dd lang="en">One week he would listen to nothing but Rossini’s sacred music, and another week Vivaldi’s concertos for wind instruments, repeating them so often that I ended up memorizing the melodies.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>罗西尼的宗教音乐 · Rossini’s sacred music</strong><a href="#track-rossini-sacred">聆听</a></div><p class="name" lang="ja">ロッシーニの宗教曲</p><p>肉桂反复听罗西尼的宗教曲磁带，书中没有细到曲名。歌单选《小庄严弥撒》中的一段。</p></div><div class="object"><div class="object-heading"><strong>维瓦尔第的管乐协奏曲 · Vivaldi’s wind concertos</strong><a href="#track-vivaldi">聆听</a></div><p class="name" lang="ja">ヴィヴァルディの管楽器のコンチェルト</p><p>原文和英译都指安东尼奥·维瓦尔第，林译误作「贝瓦尔德」。作品编号不详，歌单选其长笛协奏曲《海上风暴》首乐章。</p></div></div></article>
+<article class="scene" id="scene40"><h4>闭眼时仍听见巴赫</h4><p>冈田闭上眼睛，肉桂早上反复播放的旋律还在脑里。这部作品也出现在本章标题中。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">巴赫《音乐的奉献》。</dd></div><div><dt>日文原文</dt><dd lang="ja">バッハの「音楽の捧げもの」だ。</dd></div><div><dt>Rubin 英译 · 第三部第14章</dt><dd lang="en">It was Bach’s “Musical Offering,” still there in my head like the lingering murmur of a crowd in a high-ceilinged auditorium.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《音乐的奉献》 · Musical Offering, BWV 1079</strong><a href="#track-offering">聆听</a></div><p class="name" lang="ja">バッハ「音楽の捧げもの」</p><p>巴赫围绕普鲁士国王腓特烈二世所给主题写成的复调作品集。肉桂反复播放，旋律留在冈田脑海里，歌单选三声部里切尔卡。</p></div></div></article>
+</section>
+<section class="chapter" id="ch-3-16"><h3>第16章 · 有可能到此为止（笠原May视点之四）</h3>
+<article class="scene" id="scene41"><h4>假发工场的有线广播</h4><p>笠原在信里拿两组音乐人举例，形容工场轮播的流行乐。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">如果你是巴里·马尼罗迷和埃亚·萨普莱迷，想必会中意这里。</dd></div><div><dt>日文原文</dt><dd lang="ja">もしねじまき鳥さんがバリー・マニロウとエア・サプライのファンなら、ここが気に入るかもしれません。</dd></div><div><dt>Rubin 英译 · 第三部第15章</dt><dd lang="en">If you’re a big fan of Barry Manilow or Air Supply, Mr.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>巴里·曼尼洛 · Barry Manilow</strong><a href="#track-manilow">聆听</a></div><p class="name" lang="ja">バリー・マニロウ</p><p>美国流行歌手和唱作人。笠原以他的歌迷为例形容工厂有线广播的口味。</p></div><div class="object"><div class="object-heading"><strong>空气补给乐队 · Air Supply</strong><a href="#track-air">聆听</a></div><p class="name" lang="ja">エア・サプライ</p><p>由格雷厄姆·拉塞尔与拉塞尔·希区柯克组成的流行二人组。笠原没有说广播播放了哪首歌。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-3-17"><h3>第17章 · 整个世界的疲敝与重荷、神灯</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-18"><h3>第18章 · 试缝室、继任人</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-19"><h3>第19章 · 傻里傻气的雨蛙女儿（笠原May视点之五）</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-20"><h3>第20章 · 地下迷宫、肉桂的两扇门</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-3-21"><h3>第21章 · 肉豆蔻的话</h3>
+<article class="scene" id="scene42"><h4>母亲离开公司以后</h4><p>肉桂料理家务，空隙里弹奏莫扎特和海顿，书里未给作品编号。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">按理已到上初中年龄的肉桂代母亲料理家务，家务之余弹莫扎特和海顿的奏鸣曲，学会了几门外语。</dd></div><div><dt>日文原文</dt><dd lang="ja">普通なら中学校に上がる年齢になっていたシナモンは、母親のかわりに家事をこなし、その合間にモーツァルトやハイドンのソナタを弾き、いくつかの語学を修得した。</dd></div><div><dt>Rubin 英译 · 第三部第20章</dt><dd lang="en">Cinnamon, who would normally have begun middle school, took care of the house in his mother’s stead, playing Mozart and Haydn sonatas between chores and studying several languages.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>莫扎特的奏鸣曲 · Mozart sonatas</strong><a href="#track-mozart-sonata">聆听</a></div><p class="name" lang="ja">モーツァルトのソナタ</p><p>肉桂在做家务的间隙弹奏，作品编号不详。歌单以 C 大调奏鸣曲 K. 545 第一乐章为例。</p></div><div class="object"><div class="object-heading"><strong>海顿的奏鸣曲 · Haydn sonatas</strong><a href="#track-haydn-sonata">聆听</a></div><p class="name" lang="ja">ハイドンのソナタ</p><p>肉桂在母亲闭门不出时弹的另一类作品。歌单以 D 大调钢琴奏鸣曲 Hob. XVI:37 第一乐章为例。</p></div></div></article>
+<article class="scene" id="scene43"><h4>百货公司老板夫人</h4><p>肉豆蔻早年的支持者曾是歌剧歌手，书中没有交代艺名与唱过的作品。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">夫人年轻时当过歌剧歌手，聪颖而充满活力。</dd></div><div><dt>日文原文</dt><dd lang="ja">若い頃にオペラ歌手をしていたことがある、聡明でバイタリティーに溢れた女性だった。</dd></div><div><dt>Rubin 英译 · 第三部第20章</dt><dd lang="en">The first beneficiary of her strange power was the wife of a department store owner, a bright, energetic woman who had been an opera singer in her youth.</dd></div></dl></details><div class="objects"></div></article>
+</section>
+<section class="chapter empty" id="ch-3-22"><h3>第22章 · 上吊宅院之谜（其二）</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-23"><h3>第23章 · 世界上形形色色的水母、变形报废的人</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-24"><h3>第24章 · 数羊、位于圆圈中央的</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-3-25"><h3>第25章 · 信号变红、远处伸来的长手</h3>
+<article class="scene" id="scene44"><h4>烤面包时连听三天的亨德尔</h4><p>肉桂听着大协奏曲做早餐。书里只给作曲者和体裁。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">肉桂把上衣挂在衣架，一边听亨德尔的合奏协奏曲（他已连听三天了），一边在厨房做红茶，给尚未吃早餐的母亲烤面包片。</dd></div><div><dt>日文原文</dt><dd lang="ja">シナモンは上着をハンガーにかけ、ヘンデルのコンチェルト・グロッソのテープを聴きながら（彼は三日間ずっとその音楽を聴いていた）キッチンで紅茶を作り、まだ朝食を食べていないナツメグのためにトーストを焼いた。</dd></div><div><dt>Rubin 英译 · 第三部第24章</dt><dd lang="en">Cinnamon hung up his suit coat and, while listening to a Handel Concerto Grosso (for the third day in a row), he went to the kitchen to make tea and toast for his mother, who had not yet eaten breakfast.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>亨德尔的大协奏曲 · Handel’s concerto grosso</strong><a href="#track-handel">聆听</a></div><p class="name" lang="ja">ヘンデルのコンチェルト・グロッソ</p><p>肉桂连续三天听这盒磁带。书中没有作品编号，歌单以 Op. 6 No. 1 的开头为例。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-3-26"><h3>第26章 · 损毁者、熟透的果实</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-27"><h3>第27章 · 三角形的耳朵、雪橇的铃声</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-28"><h3>第28章 · 拧发条鸟年代记#8(或第二次不得要领的杀戮)</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-29"><h3>第29章 · 肉豆蔻进化链中失却的一环</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-3-30"><h3>第30章 · 房子不可信赖（笠原May视点之六）</h3>
+<article class="scene" id="scene45"><h4>空宅以前的两个女孩</h4><p>笠原回忆大女孩学钢琴、小女孩学小提琴，未点名作品。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">时间一晚，灯光就一个接一个消失不见。大女孩学弹钢琴，小女孩学拉小提琴（大女孩比我大，小女孩比我小）。</dd></div><div><dt>日文原文</dt><dd lang="ja">上の女の子はピアノを習っていて、下の子はバイオリンを習っていました（上の子は私より年上で、下の子は私より年下だった）。</dd></div><div><dt>Rubin 英译 · 第三部第28章</dt><dd lang="en">The older girl took piano lessons, the younger one violin (the older one was older than me, the younger one younger).</dd></div></dl></details><div class="objects"></div></article>
+</section>
+<section class="chapter empty" id="ch-3-31"><h3>第31章 · 空屋的诞生、替换了的马</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-3-32"><h3>第32章 · 加纳马耳他的秃尾巴、剥皮鲍里斯</h3>
+<article class="scene" id="scene46"><h4>泳池里的圣诞音乐</h4><p>冈田在泳池里听见天花板扬声器的节日音乐，具体歌曲未写出。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">天花板扩音器传来圣诞节音乐。</dd></div><div><dt>日文原文</dt><dd lang="ja">天井のスピーカーからはクリスマスの音楽が聞こえていた。</dd></div><div><dt>Rubin 英译 · 第三部第30章</dt><dd lang="en">The ceiling speakers were playing Christmas music.</dd></div></dl></details><div class="objects"></div></article>
+</section>
+<section class="chapter" id="ch-3-33"><h3>第33章 · 消失的棒球棍、回来的《贼喜鹊》</h3>
+<article class="scene" id="scene47"><h4>熟悉的男侍又出现</h4><p>冈田循着口哨辨认出男侍，吹的还是罗西尼的那支序曲。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">他仍如上次一样在吹罗西尼的《贼喜鹊》序曲。</dd></div><div><dt>日文原文</dt><dd lang="ja">彼は前と同じようにロッシーニの『泥棒かささぎ』序曲を吹いていた。</dd></div><div><dt>Rubin 英译 · 第三部第31章</dt><dd lang="en">As before, he was whistling the overture to Rossini’s The Thieving Magpie—not an easy tune to whistle, but it seemed to give him no trouble.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《贼喜鹊》序曲 · La gazza ladra: Overture</strong><a href="#track-magpie">聆听</a></div><p class="name" lang="ja">ロッシーニ『泥棒かささぎ』序曲</p><p>罗西尼 1817 年歌剧的序曲，以军鼓滚奏开场。小说开篇点名克劳迪奥·阿巴多指挥伦敦交响乐团，后文把它与托斯卡尼尼的演绎并置。</p></div></div></article>
+<article class="scene" id="scene48"><h4>童年家中的唱片</h4><p>口哨使冈田想起家里的托斯卡尼尼唱片，也让他把这种演绎和阿巴多作了比较。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">小时候家里有托斯卡尼尼指挥的这一序曲的唱片。 […] 较之克劳迪奥·阿巴多那充满青春活力和现代感的流畅华丽的演奏，托斯卡尼尼则令人热血沸腾跃跃欲试，就像经过一场激烈格斗之后把强敌压在身下而即将开始慢慢的绞杀。</dd></div><div><dt>日文原文</dt><dd lang="ja">子供のころ僕の家にはトスカニーニの指揮するその序曲のレコードがあった。 […] クラウディオ・アバドの若々しい現代的で流麗な演奏に比べれば、それは激しい格闘の末に強敵を組み伏せ、さてこれからゆっくりと絞め殺そうかというような血湧き肉躍る演奏だった。</dd></div><div><dt>Rubin 英译 · 第三部第31章</dt><dd lang="en">It had been conducted by Toscanini. […] Compared with Claudio Abbado’s youthful, fluid, contemporary performance, Toscanini’s had had a blood-stirring intensity to it, like the slow strangulation of a powerful foe who has been downed after a violent battle.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《贼喜鹊》序曲（托斯卡尼尼） · La gazza ladra: Overture — Toscanini</strong><a href="#track-magpie-toscanini">聆听</a></div><p class="name" lang="ja">トスカニーニ指揮『泥棒かささぎ』序曲</p><p>叙述者记得童年家里的托斯卡尼尼唱片，并把他的紧张感与阿巴多的流畅作比较。歌单采用托斯卡尼尼指挥的录音，唱片发行版未交代。</p></div><div class="object"><div class="object-heading"><strong>《贼喜鹊》序曲 · La gazza ladra: Overture</strong><a href="#track-magpie">聆听</a></div><p class="name" lang="ja">ロッシーニ『泥棒かささぎ』序曲</p><p>罗西尼 1817 年歌剧的序曲，以军鼓滚奏开场。小说开篇点名克劳迪奥·阿巴多指挥伦敦交响乐团，后文把它与托斯卡尼尼的演绎并置。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-3-34"><h3>第34章 · 让别人想象（剥皮鲍里斯故事的继续）</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter" id="ch-3-35"><h3>第35章 · 危险的场所、电视机前的人们、虚幻人</h3>
+<article class="scene" id="scene49"><h4>男侍放下托盘后</h4><p>他再次吹着《贼喜鹊》离开，冈田据此在走廊上跟踪他。</p><details class="quotes"><summary>版本对照</summary><dl class="versions"><div><dt>林少华中译</dt><dd lang="zh-CN">他关好门，正了正姿势，重新吹着《贼喜鹊》空着两手快步折回原路。</dd></div><div><dt>日文原文</dt><dd lang="ja">彼はドアを閉めると居ずまいをただし、また『泥棒かささぎ』を口笛で吹きながら、手ぶらで足早に来た道を引き返していった。</dd></div><div><dt>Rubin 英译 · 第三部第33章</dt><dd lang="en">After closing the door, he straightened himself and began whistling The Thieving Magpie as he hurried back along the route he had followed here.</dd></div></dl></details><div class="objects"><div class="object"><div class="object-heading"><strong>《贼喜鹊》序曲 · La gazza ladra: Overture</strong><a href="#track-magpie">聆听</a></div><p class="name" lang="ja">ロッシーニ『泥棒かささぎ』序曲</p><p>罗西尼 1817 年歌剧的序曲，以军鼓滚奏开场。小说开篇点名克劳迪奥·阿巴多指挥伦敦交响乐团，后文把它与托斯卡尼尼的演绎并置。</p></div></div></article>
+</section>
+<section class="chapter empty" id="ch-3-36"><h3>第36章 · 萤火虫的光、魔法的消解、早晨闹钟响起的世界</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-37"><h3>第37章 · 普通的现实匕首、事先预言了的事情</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-38"><h3>第38章 · 鸭子人儿的故事、影与泪（笠原May视点之七）</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-39"><h3>第39章 · 两种不同的消息、杳然消失了的</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-40"><h3>第40章 · 拧发条鸟年代记#17（久美子的信）</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+<section class="chapter empty" id="ch-3-41"><h3>第41章 · 再见</h3>
+<p class="small">本章未查到可定位的音乐引用。</p>
+</section>
+</section>
+<section id="playlist">
+  <h2>Spotify 聆听曲目</h2>
+  <p>按书中首次出现的顺序排列。小说点明录音时优先使用该演绎，未点名的曲目以音乐人的代表作或同类选段补充。每个场景仍保留重复出现的音乐。</p>
+  <p><a href="https://open.spotify.com/playlist/0SmHtG8SHjRW8QlJH7muHU" target="_blank" rel="noopener noreferrer">打开 Spotify 歌单</a> <span class="small">· 44 首</span></p>
+  <div class="table"><table>
+    <thead><tr><th scope="col">顺序</th><th scope="col">曲目与音乐人</th><th scope="col">性质</th><th scope="col">首次</th><th scope="col">聆听</th></tr></thead>
+    <tbody><tr id="track-magpie"><td>1</td><td><b>La gazza ladra: Overture</b><br>Gioachino Rossini, London Symphony Orchestra, Claudio Abbado</td><td>点名录音</td><td><a href="#scene1">第一部第1章</a></td><td><a href="https://open.spotify.com/track/5DtIbsSmYV6MPW36UbqYYy" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-malta"><td>2</td><td><b>The Maltese Melody</b><br>Herb Alpert &amp; The Tijuana Brass</td><td>点名录音</td><td><a href="#scene4">第一部第3章</a></td><td><a href="https://open.spotify.com/track/1TKiYvCw9jPRIlzdtWS4tF" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-tara"><td>3</td><td><b>Tara&#x27;s Theme</b><br>Percy Faith &amp; His Orchestra</td><td>点名录音</td><td><a href="#scene5">第一部第5章</a></td><td><a href="https://open.spotify.com/track/3HOIps40xguYa3xCkfTtaN" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-summer"><td>4</td><td><b>Theme from &quot;A Summer Place&quot;</b><br>Percy Faith &amp; His Orchestra</td><td>点名录音</td><td><a href="#scene6">第一部第5章</a></td><td><a href="https://open.spotify.com/track/77laaqPYPavCt1Tsxn4tbK" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-connie"><td>5</td><td><b>Pretty Little Baby</b><br>Connie Francis</td><td>代表作</td><td><a href="#scene7">第一部第5章</a></td><td><a href="https://open.spotify.com/track/5GQPBzoRBDxcAjwSSluQXD" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-dolphy"><td>6</td><td><b>Hat And Beard</b><br>Eric Dolphy</td><td>代表作</td><td><a href="#scene10">第一部第6章</a></td><td><a href="https://open.spotify.com/track/2VzRmb0GCPDBv6FddHGu7s" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-vanhalen"><td>7</td><td><b>Jump - 2015 Remaster</b><br>Van Halen</td><td>代表作</td><td><a href="#scene11">第一部第7章</a></td><td><a href="https://open.spotify.com/track/7N3PAbqfTjSEU1edb2tY8j" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-hawaiian"><td>8</td><td><b>The Hawaiian Wedding Song</b><br>Andy Williams</td><td>点名录音</td><td><a href="#scene12">第一部第7章</a></td><td><a href="https://open.spotify.com/track/0bDTWdLbzsYMUuj8HNdSPC" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-sunset"><td>9</td><td><b>Canadian Sunset</b><br>Andy Williams, The Williams Brothers</td><td>点名录音</td><td><a href="#scene12">第一部第7章</a></td><td><a href="https://open.spotify.com/track/3a61Av1nFpteS2ugCVrVN5" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-mendes"><td>10</td><td><b>Magalenha</b><br>Sérgio Mendes</td><td>代表作</td><td><a href="#scene13">第一部第7章</a></td><td><a href="https://open.spotify.com/track/36SJ7ZFx8J1f1RsewmUwMX" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-kaempfert"><td>11</td><td><b>Afrikaan Beat</b><br>Bert Kaempfert</td><td>代表作</td><td><a href="#scene13">第一部第7章</a></td><td><a href="https://open.spotify.com/track/6qCCiF2yLCkKZ1YcY3TzpG" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-strings"><td>12</td><td><b>Theme from a Summer Place (From &quot;A Summer Place&quot;)</b><br>101 Strings Orchestra</td><td>代表作</td><td><a href="#scene13">第一部第7章</a></td><td><a href="https://open.spotify.com/track/5LQLat0IFwgpsJbQ6NdYcv" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-ayler"><td>13</td><td><b>Summertime</b><br>Albert Ayler</td><td>代表作</td><td><a href="#scene14">第一部第7章</a></td><td><a href="https://open.spotify.com/track/3NApFS9VemWMltaLDuDDUU" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-cherry"><td>14</td><td><b>Brown Rice</b><br>Don Cherry</td><td>代表作</td><td><a href="#scene14">第一部第7章</a></td><td><a href="https://open.spotify.com/track/2u7vy4E7raAt291mJwxxK4" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-taylor"><td>15</td><td><b>Just Friends</b><br>Cecil Taylor</td><td>代表作</td><td><a href="#scene14">第一部第7章</a></td><td><a href="https://open.spotify.com/track/4YaKr8CtbXWl4AJKy8uNxo" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-billie"><td>16</td><td><b>Billie Jean</b><br>Michael Jackson</td><td>点名录音</td><td><a href="#scene18">第一部第7章</a></td><td><a href="https://open.spotify.com/track/7J1uxwnxfQLu4APicE5Rnj" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-johnny"><td>17</td><td><b>Johnny Angel</b><br>Shelley Fabares</td><td>点名曲目</td><td><a href="#scene19">第一部第7章</a></td><td><a href="https://open.spotify.com/track/0uyr9z8AgTzRX0Gr4IOOkZ" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-bach-violin"><td>18</td><td><b>Sonata No. 1 for Solo Violin in G Minor, BWV 1001: I. Adagio</b><br>Johann Sebastian Bach, Hilary Hahn</td><td>同类选段</td><td><a href="#scene21">第二部第1章</a></td><td><a href="https://open.spotify.com/track/2lh5pqyvcUnXpsGRzhm737" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-ebb"><td>19</td><td><b>Ebb Tide</b><br>Robert Maxwell</td><td>点名录音</td><td><a href="#scene22">第二部第1章</a></td><td><a href="https://open.spotify.com/track/5rrlMwWSaLCIWRvPzXaMUl" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-eight"><td>20</td><td><b>Eight Days A Week - Remastered 2009</b><br>The Beatles</td><td>原曲录音</td><td><a href="#scene23">第二部第1章</a></td><td><a href="https://open.spotify.com/track/1Dg4dFJr3HW7sbA7vPejre" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-tchaikovsky"><td>21</td><td><b>Tchaikovsky: Serenade for Strings in C Major, Op. 48: II. Valse. Moderato</b><br>Pyotr Ilyich Tchaikovsky, Sir John Barbirolli, London Symphony Orchestra</td><td>点名作品选段</td><td><a href="#scene27">第二部第11章</a></td><td><a href="https://open.spotify.com/track/6Jd97NC2jSvQN01R394jjD" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-schumann"><td>22</td><td><b>Vogel als Prophet, Op. 82: No. 7</b><br>Robert Schumann, Arthur Rubinstein</td><td>点名曲目</td><td><a href="#scene27">第二部第11章</a></td><td><a href="https://open.spotify.com/track/4r47laI3jh9df9zjKezxhD" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-sanjose"><td>23</td><td><b>Do You Know The Way To San Jose</b><br>Burt Bacharach</td><td>点名音乐人录音</td><td><a href="#scene29">第二部第18章</a></td><td><a href="https://open.spotify.com/track/4liuUOjItv1Utjvua26amT" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-dream"><td>24</td><td><b>Dream (with The Ken Lane Singers) - 78 rpm Version</b><br>Frank Sinatra, Ken Lane Singers</td><td>点名曲目</td><td><a href="#scene30">第二部第18章</a></td><td><a href="https://open.spotify.com/track/7J7vAxMf0Ch8bKSAzZV8da" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-little-blue"><td>25</td><td><b>Little Girl Blue</b><br>Frank Sinatra</td><td>点名曲目</td><td><a href="#scene30">第二部第18章</a></td><td><a href="https://open.spotify.com/track/1QZ263NhvkKkWYwwQkLwDm" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-haydn-quartet"><td>26</td><td><b>Haydn: String Quartet in D Major, Op. 64 No. 5, Hob. III:63 &quot;Lark&quot;: I. Allegro moderato</b><br>Joseph Haydn, Endellion String Quartet</td><td>同类选段</td><td><a href="#scene31">第三部第6章</a></td><td><a href="https://open.spotify.com/track/10AAQ4W8yVCtFhASh7kg6C" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-bach-harpsichord"><td>27</td><td><b>Goldberg Variations, BWV 988: Aria</b><br>Johann Sebastian Bach, Pierre Hantaï</td><td>同类选段</td><td><a href="#scene32">第三部第6章</a></td><td><a href="https://open.spotify.com/track/43iHp0CL7l5ZOeETiKUDMA" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-springsteen"><td>28</td><td><b>Dancing In the Dark</b><br>Bruce Springsteen</td><td>代表作</td><td><a href="#scene33">第三部第7章</a></td><td><a href="https://open.spotify.com/track/7FwBtcecmlpc1sLySPXeGE" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-jarrett"><td>29</td><td><b>Köln, January 24, 1975, Part I - Live</b><br>Keith Jarrett</td><td>代表作</td><td><a href="#scene34">第三部第8章</a></td><td><a href="https://open.spotify.com/track/0T4KV1pj8as2xvdHZAP5ae" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-scarborough"><td>30</td><td><b>Scarborough Fair / Canticle</b><br>Simon &amp; Garfunkel</td><td>歌词暗示</td><td><a href="#scene35">第三部第8章</a></td><td><a href="https://open.spotify.com/track/3g2fYZW5v2od8KIF7VktT0" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-flute"><td>31</td><td><b>Mozart: Die Zauberflöte, K. 620, Act 1: &quot;Der Vogelfänger bin ich ja&quot; (Papageno)</b><br>Wolfgang Amadeus Mozart, Wolfgang Sawallisch, Walter Berry, Orchester der Bayerischen Staatsoper München</td><td>点名作品选段</td><td><a href="#scene36">第三部第10章</a></td><td><a href="https://open.spotify.com/track/5azNOPAKNOPs828GvzV0H6" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-bach"><td>32</td><td><b>Cello Suite No. 1 in G Major, BWV 1007: I. Prélude</b><br>Johann Sebastian Bach, Yo-Yo Ma</td><td>代表作</td><td><a href="#scene38">第三部第15章</a></td><td><a href="https://open.spotify.com/track/17i5jLpzndlQhbS4SrTd0B" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-mozart"><td>33</td><td><b>Piano Concerto No. 21 in C Major, K. 467: II. Andante</b><br>Wolfgang Amadeus Mozart, London Mozart Players, Howard Shelley</td><td>代表作</td><td><a href="#scene38">第三部第15章</a></td><td><a href="https://open.spotify.com/track/3icDAkAImzq03VBb6j5wE5" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-poulenc"><td>34</td><td><b>Sonata for Cello and Piano, FP 143: II. Cavatine</b><br>Francis Poulenc, Basile Ausländer, Jansen Ryser</td><td>代表作</td><td><a href="#scene38">第三部第15章</a></td><td><a href="https://open.spotify.com/track/02hsCewOQNNo9hSxtW2b50" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-bartok"><td>35</td><td><b>Romanian Folk Dances, Sz 56: III. Pe-loc - Andante</b><br>Béla Bartók, Andrew Rangell</td><td>代表作</td><td><a href="#scene38">第三部第15章</a></td><td><a href="https://open.spotify.com/track/5OBRNkW5cvFo6UOHqQ5BUO" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-rossini-sacred"><td>36</td><td><b>Petite messe solennelle: Kyrie</b><br>Gioachino Rossini, Orchestre de chambre de Paris, Accentus, Ottavio Dantone</td><td>同类选段</td><td><a href="#scene39">第三部第15章</a></td><td><a href="https://open.spotify.com/track/6O2wYjOxTgWlRNVkPOJFUy" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-vivaldi"><td>37</td><td><b>Flute Concerto in F Major, Op. 10 No. 1, RV 433 &quot;La tempesta di mare&quot;: I. Allegro</b><br>Antonio Vivaldi, Jiří Válek, Capella Istropolitana, Jaroslav Krcek</td><td>同类选段</td><td><a href="#scene39">第三部第15章</a></td><td><a href="https://open.spotify.com/track/7wskw2q5NwYQMYdnvcvcPv" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-offering"><td>38</td><td><b>Musical Offering, BWV 1079: 1. Ricercar a 3</b><br>Johann Sebastian Bach, Musica Antiqua Köln, Reinhard Goebel</td><td>点名作品选段</td><td><a href="#scene40">第三部第15章</a></td><td><a href="https://open.spotify.com/track/6dMNtMubsFEyg7O60AfUbo" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-manilow"><td>39</td><td><b>Copacabana (At the Copa) - Short Version</b><br>Barry Manilow</td><td>代表作</td><td><a href="#scene41">第三部第16章</a></td><td><a href="https://open.spotify.com/track/5FMXrphygZ4z3gVDHGWxgl" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-air"><td>40</td><td><b>All Out Of Love</b><br>Air Supply</td><td>代表作</td><td><a href="#scene41">第三部第16章</a></td><td><a href="https://open.spotify.com/track/3bbqxv8GN3RhaPnrWxFbmP" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-mozart-sonata"><td>41</td><td><b>Piano Sonata No. 16 in C Major, K. 545 &quot;Sonata facile&quot;: I. Allegro</b><br>Wolfgang Amadeus Mozart, Mitsuko Uchida</td><td>同类选段</td><td><a href="#scene42">第三部第21章</a></td><td><a href="https://open.spotify.com/track/101XYpP7fpHCWR3NPNbTDi" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-haydn-sonata"><td>42</td><td><b>Piano Sonata in D Major, Hob. XVI:37: I. Allegro con brio</b><br>Joseph Haydn, Marc-André Hamelin</td><td>同类选段</td><td><a href="#scene42">第三部第21章</a></td><td><a href="https://open.spotify.com/track/13HzXsfX8sjhn5iDVnIUna" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-handel"><td>43</td><td><b>Concerto grosso G-Dur, Op. 6 Nr. 1, HWV 319: I. A tempo giusto</b><br>George Frideric Handel, Academy of St. Martin in the Fields, Iona Brown</td><td>同类选段</td><td><a href="#scene44">第三部第25章</a></td><td><a href="https://open.spotify.com/track/4QNAo4v15FIz1O0w6AHmYU" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr>
+<tr id="track-magpie-toscanini"><td>44</td><td><b>La gazza ladra, IGR 28: &quot;Ouverture&quot;</b><br>Gioachino Rossini, Orchestra del Teatro alla Scala, Milano, Arturo Toscanini</td><td>点名指挥</td><td><a href="#scene48">第三部第33章</a></td><td><a href="https://open.spotify.com/track/67VLHjGfmSE0xR6jaQrbxW" target="_blank" rel="noopener noreferrer">Spotify</a></td></tr></tbody>
+  </table></div>
+</section>
+<section id="editions">
+  <h2>版本与来源</h2>
+  <p>循简中篇章排序。英译本个别段落被压缩、省略或移动，三语对照注明英文章节及未收录的场景。</p>
+  <ul><li>简体中文 · 上海译文出版社，林少华译，ISBN 9787532748471。</li><li>日文 · 新潮文库版合辑，收录第一至第三部。</li><li>英文 · Vintage 电子版，Jay Rubin 译，ISBN 9780307762702。第二部有删节，第三部章序与中、日文有差异。</li></ul>
+  <details><summary>参照资料</summary><ul><li><a href="https://search.worldcat.org/search?q=bn%3A9787532748471" target="_blank" rel="noopener noreferrer">上海译文出版社 · 林少华译本（ISBN 9787532748471）</a></li><li><a href="https://1q84.shinchosha.co.jp/murakami/1994.html" target="_blank" rel="noopener noreferrer">新潮社 · 日文版三部书目</a></li><li><a href="https://www.penguinrandomhouse.com/books/118727/the-wind-up-bird-chronicle-by-haruki-murakami/" target="_blank" rel="noopener noreferrer">Penguin Random House · Jay Rubin 英译本</a></li><li><a href="https://www.waseda.jp/inst/wihl-annex/news-en/1366" target="_blank" rel="noopener noreferrer">早稻田大学国际文学馆 · 阿巴多与伦敦交响乐团的《贼喜鹊》</a></li><li><a href="https://www.onamrecords.com/artists/herb-alpert-the-tijuana-brass/discography/japan/a-m-records/ams-7/the-maltese-melody" target="_blank" rel="noopener noreferrer">日本 A&amp;M 单曲目录 · The Maltese Melody</a></li><li><a href="https://www.loc.gov/static/programs/national-recording-preservation-board/documents/SongsForYoungLovers.pdf" target="_blank" rel="noopener noreferrer">美国国会图书馆 · Sinatra 的 Songs for Young Lovers</a></li><li><a href="https://www.youtube.com/watch?v=Mc3HyaosDz0" target="_blank" rel="noopener noreferrer">Universal Music · 康妮·弗朗西丝演唱 Where the Boys Are</a></li></ul></details>
+</section>
+</main>
+<script>
+const search = document.querySelector('#query');
+const result = document.querySelector('#result');
+const chapters = [...document.querySelectorAll('.chapter')];
+const normalize = value => value.normalize('NFKC').toLocaleLowerCase().trim();
+function applySearch() {
+  const query = normalize(search.value);
+  let matches = 0;
+  for (const chapter of chapters) {
+    let visible = 0;
+    for (const scene of chapter.querySelectorAll('.scene')) {
+      scene.hidden = !normalize(scene.textContent).includes(query);
+      visible += Number(!scene.hidden);
+    }
+    chapter.hidden = Boolean(query) && visible === 0;
+    matches += visible;
+  }
+  for (const part of document.querySelectorAll('.book-part')) {
+    part.hidden = Boolean(query) && ![...part.querySelectorAll('.chapter')].some(chapter => !chapter.hidden);
+  }
+  result.textContent = query ? '匹配 ' + matches + ' 处场景' : '';
+}
+search.addEventListener('input', applySearch);
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (!link) return;
+  search.value = '';
+  applySearch();
+});
+</script>
+</body>
+</html>

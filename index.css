@@ -27,6 +27,7 @@ h1 { margin: 0; font-size: clamp(2.6rem, 7vw, 5.3rem); letter-spacing: -.025em; 
 .book { display: flex; flex-direction: column; border: 1px solid #3b4650; border-radius: 1rem; overflow: hidden; background: #202933; }
 .dance { --cover: #6d3934; --label: #c97e69; --accent: #ffcab2; }
 .forest { --cover: #284d45; --label: #67a18d; --accent: #b4e1ce; }
+.wind { --cover: #354765; --label: #8097bd; --accent: #c6dcfa; }
 
 .book-cover {
   position: relative;
@@ -74,6 +75,10 @@ h2 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.2; }
 .index-link:hover { background: transparent; color: var(--accent); }
 .playlist-link { color: var(--accent); text-underline-offset: .25em; }
 .playlist-link:hover { color: #fff; }
+
+@media (min-width: 56rem) {
+  .books { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 
 @media (max-width: 42rem) {
   .books { grid-template-columns: 1fr; }
